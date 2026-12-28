@@ -6,12 +6,18 @@ List of languages/frameworks/libraries I used includes the following:
 - Flask framework
 ---  
 - Java
+- Spring
+- Kotlin
+- Jetpack Compose
+- Android development
 ---  
 - JavaScript/TypeScript
 - Next.JS
 - React.JS
 - Nest.JS
 - Express.JS
+- Angular.JS
+- Vue.JS
 ---
 - C#
 - .NET framework
